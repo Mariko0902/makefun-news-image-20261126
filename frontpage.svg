@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#f7f3ea"/>
+  <style>
+    text { font-family: Inter, sans-serif; fill: #141414; }
+    .cream { fill: #f7f3ea; }
+    .card { fill: #fffdf7; }
+    .num { font-weight: 700; font-size: 28px; }
+    .label { font-size: 11px; }
+    .headline { font-size: 16px; font-weight: 700; }
+    .body { font-size: 13px; }
+    .source { font-size: 9px; font-weight: 700; letter-spacing: 0.65px; }
+    .item { font-size: 11.5px; }
+    .item-place { font-weight: 700; }
+  </style>
+
+  <rect x="32" y="32" width="960" height="44" fill="#141414"/>
+  <text x="46" y="62" class="cream" font-size="24" font-weight="700" letter-spacing="0.35">THE WORLD IN ONE DAY</text>
+  <text x="978" y="51" class="cream" font-size="12" text-anchor="end">38 stories · 10 regions · 26 Nov 2026</text>
+  <text x="978" y="66" class="cream" font-size="10.5" font-weight="700" letter-spacing="1.1" text-anchor="end">THURSDAY EDITION</text>
+
+  <text x="32" y="111" font-size="30" font-weight="700">Zelensky warns Russia mass strike is coming</text>
+  <text x="32" y="132" font-size="13.5">Trump urges Putin to pull back; EU split on €45bn Ukraine loan; Kuwait drones kill 2 Italians.</text>
+
+  <g>
+    <rect x="32" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="43" y="171" class="num" fill="#b3231b">12,021</text>
+    <text x="43" y="189" class="label">DRC Ebola cases</text>
+    <rect x="193" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="204" y="171" class="num" fill="#1d4e89">77,000</text>
+    <text x="204" y="189" class="label">UK net migration</text>
+    <rect x="354" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="365" y="171" class="num" fill="#b3231b">€45bn</text>
+    <text x="365" y="189" class="label">Ukraine loan at stake</text>
+    <rect x="515" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="526" y="171" class="num" fill="#1d4e89">113</text>
+    <text x="526" y="183" class="label">drones overnight ·</text>
+    <text x="526" y="195" class="label">Ukraine</text>
+    <rect x="676" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="687" y="171" class="num" fill="#b3231b" font-size="21">6.2bn kWh</text>
+    <text x="687" y="189" class="label">China green-power trade</text>
+    <rect x="837" y="140" width="153" height="58" fill="#e8e1d3"/>
+    <text x="848" y="171" class="num" fill="#1d4e89">~1M</text>
+    <text x="848" y="183" class="label">US without power ·</text>
+    <text x="848" y="195" class="label">storm</text>
+  </g>
+
+  <rect x="32" y="206" width="960" height="22" fill="#1d4e89"/>
+  <text x="512" y="221" class="cream" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.05">Europe 10 · East Asia 6 · North America 4 · Africa 4 · Latin America 4 · Middle East 3 · South Asia 3 · Southeast Asia 1 · Oceania 1 · Global 2</text>
+
+  <g>
+    <rect x="32" y="230" width="304" height="130" class="card"/>
+    <rect x="32" y="230" width="304" height="22" fill="#141414"/>
+    <text x="40" y="245" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">UKRAINE · WAR</text>
+    <rect x="270" y="234" width="58" height="15" rx="3" fill="#141414"/>
+    <text x="299" y="245" class="cream" font-size="9" font-weight="700" text-anchor="middle">CLAIM</text>
+    <rect x="44" y="262" width="42" height="38" fill="#141414"/>
+    <text x="65" y="290" font-size="27" font-weight="700" class="cream" text-anchor="middle">01</text>
+    <text x="94" y="278" class="headline">Zelensky warns mass</text>
+    <text x="94" y="296" class="headline">strike is coming</text>
+    <text x="44" y="315" class="body">113 drones + missiles overnight;</text>
+    <text x="44" y="329" class="body">hits at 20 locations; power</text>
+    <text x="44" y="343" class="body">crews in 6 regions.</text>
+    <text x="44" y="356" class="source">SOURCE: AL JAZEERA / AP</text>
+  </g>
+
+  <g>
+    <rect x="360" y="230" width="304" height="130" class="card"/>
+    <rect x="360" y="230" width="304" height="22" fill="#141414"/>
+    <text x="368" y="245" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">KYIV · WAR</text>
+    <rect x="598" y="234" width="58" height="15" rx="3" fill="#141414"/>
+    <text x="627" y="245" class="cream" font-size="9" font-weight="700" text-anchor="middle">CLAIM</text>
+    <rect x="372" y="262" width="42" height="38" fill="#141414"/>
+    <text x="393" y="290" font-size="27" font-weight="700" class="cream" text-anchor="middle">02</text>
+    <text x="422" y="278" class="headline">Kyiv strike wounds 7;</text>
+    <text x="422" y="296" class="headline">drone kills 5 in south</text>
+    <text x="372" y="315" class="body">Shopping centre hit east of</text>
+    <text x="372" y="329" class="body">Dnipro. Vesioloye: 5 killed</text>
+    <text x="372" y="343" class="body">in parking-lot drone attack.</text>
+    <text x="372" y="356" class="source">SOURCE: AL JAZEERA</text>
+  </g>
+
+  <g>
+    <rect x="688" y="230" width="304" height="130" class="card"/>
+    <rect x="688" y="230" width="304" height="22" fill="#141414"/>
+    <text x="696" y="245" class="cream" font-size="9.2" font-weight="700" letter-spacing="0.1">KRASNODAR, RUSSIA · ENERGY</text>
+    <rect x="924" y="234" width="60" height="15" rx="3" fill="#b3231b"/>
+    <text x="954" y="245" class="cream" font-size="8.5" font-weight="700" text-anchor="middle">REPORTED</text>
+    <rect x="700" y="262" width="42" height="38" fill="#b3231b"/>
+    <text x="721" y="290" font-size="27" font-weight="700" class="cream" text-anchor="middle">03</text>
+    <text x="750" y="278" class="headline">Slavyansk refinery</text>
+    <text x="750" y="296" class="headline">burns after drones</text>
+    <text x="700" y="315" class="body">Distillation unit damaged</text>
+    <text x="700" y="329" class="body">26 Nov. Refining cut 45%</text>
+    <text x="700" y="343" class="body">since late October.</text>
+    <text x="700" y="356" class="source">SOURCE: REUTERS</text>
+  </g>
+
+  <g>
+    <rect x="32" y="360" width="304" height="130" class="card"/>
+    <rect x="32" y="360" width="304" height="22" fill="#141414"/>
+    <text x="40" y="375" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">KUWAIT · SECURITY</text>
+    <rect x="270" y="364" width="58" height="15" rx="3" fill="#141414"/>
+    <text x="299" y="375" class="cream" font-size="9" font-weight="700" text-anchor="middle">CLAIM</text>
+    <rect x="44" y="392" width="42" height="38" fill="#141414"/>
+    <text x="65" y="420" font-size="27" font-weight="700" class="cream" text-anchor="middle">04</text>
+    <text x="94" y="408" class="headline">Drones kill 2 Italians</text>
+    <text x="94" y="426" class="headline">in Kuwait</text>
+    <text x="44" y="445" class="body">Rheinmetall technicians at</text>
+    <text x="44" y="459" class="body">air-defence site; 2 injured.</text>
+    <text x="44" y="473" class="body">Iran denies, calls it staged.</text>
+    <text x="44" y="486" class="source">SOURCE: REUTERS</text>
+  </g>
+
+  <g>
+    <rect x="360" y="360" width="304" height="130" class="card"/>
+    <rect x="360" y="360" width="304" height="22" fill="#141414"/>
+    <text x="368" y="375" class="cream" font-size="9.1" font-weight="700" letter-spacing="0.1">JAZAN, SAUDI ARABIA · ENERGY</text>
+    <rect x="596" y="364" width="60" height="15" rx="3" fill="#b3231b"/>
+    <text x="626" y="375" class="cream" font-size="8.5" font-weight="700" text-anchor="middle">REPORTED</text>
+    <rect x="372" y="392" width="42" height="38" fill="#b3231b"/>
+    <text x="393" y="420" font-size="27" font-weight="700" class="cream" text-anchor="middle">05</text>
+    <text x="422" y="408" class="headline">Refinery hit; worker</text>
+    <text x="422" y="426" class="headline">killed at Jazan</text>
+    <text x="372" y="445" class="body">Nepali worker dead, several</text>
+    <text x="372" y="459" class="body">hurt; some units suspended.</text>
+    <text x="372" y="473" class="body">Coalition strikes Mocha.</text>
+    <text x="372" y="486" class="source">SOURCE: AL JAZEERA</text>
+  </g>
+
+  <g>
+    <rect x="688" y="360" width="304" height="130" class="card"/>
+    <rect x="688" y="360" width="304" height="22" fill="#141414"/>
+    <text x="696" y="375" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">GAZA · WAR</text>
+    <rect x="926" y="364" width="58" height="15" rx="3" fill="#b3231b"/>
+    <text x="955" y="375" class="cream" font-size="8.5" font-weight="700" text-anchor="middle">REPORTED</text>
+    <rect x="700" y="392" width="42" height="38" fill="#b3231b"/>
+    <text x="721" y="420" font-size="27" font-weight="700" class="cream" text-anchor="middle">06</text>
+    <text x="750" y="408" class="headline">Abu Nada killed in</text>
+    <text x="750" y="426" class="headline">Deir al-Balah strike</text>
+    <text x="700" y="445" class="body">Deputy education minister</text>
+    <text x="700" y="459" class="body">and wife killed. Ministry:</text>
+    <text x="700" y="473" class="body">19 dead in 48 hours.</text>
+    <text x="700" y="486" class="source">SOURCE: XINHUA / JPOST</text>
+  </g>
+
+  <g>
+    <rect x="32" y="490" width="304" height="130" class="card"/>
+    <rect x="32" y="490" width="304" height="22" fill="#141414"/>
+    <text x="40" y="505" class="cream" font-size="9.3" font-weight="700" letter-spacing="0.1">NORTH KOREA · NUCLEAR</text>
+    <rect x="264" y="494" width="64" height="15" rx="3" fill="#1d4e89"/>
+    <text x="296" y="505" class="cream" font-size="8.7" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="44" y="522" width="42" height="38" fill="#1d4e89"/>
+    <text x="65" y="550" font-size="27" font-weight="700" class="cream" text-anchor="middle">07</text>
+    <text x="94" y="538" class="headline">Kim flaunts warheads,</text>
+    <text x="94" y="556" class="headline">vows irreversible</text>
+    <text x="44" y="575" class="body">Hwasan-31 tactical warheads</text>
+    <text x="44" y="589" class="body">shown; centrifuge halls.</text>
+    <text x="44" y="603" class="body">Seoul est.: 80-120 weapons.</text>
+    <text x="44" y="616" class="source">SOURCE: KCNA / AP</text>
+  </g>
+
+  <g>
+    <rect x="360" y="490" width="304" height="130" class="card"/>
+    <rect x="360" y="490" width="304" height="22" fill="#141414"/>
+    <text x="368" y="505" class="cream" font-size="9.4" font-weight="700" letter-spacing="0.1">LONDON · MIGRATION</text>
+    <rect x="592" y="494" width="64" height="15" rx="3" fill="#1d4e89"/>
+    <text x="624" y="505" class="cream" font-size="8.7" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="372" y="522" width="42" height="38" fill="#1d4e89"/>
+    <text x="393" y="550" font-size="27" font-weight="700" class="cream" text-anchor="middle">08</text>
+    <text x="422" y="538" class="headline">UK net migration falls</text>
+    <text x="422" y="556" class="headline">to 77,000</text>
+    <text x="372" y="575" class="body">Year to June 2026, down from</text>
+    <text x="372" y="589" class="body">204,000. Lowest since 1997</text>
+    <text x="372" y="603" class="body">outside pandemic.</text>
+    <text x="372" y="616" class="source">SOURCE: ONS / REUTERS</text>
+  </g>
+
+  <g>
+    <rect x="688" y="490" width="304" height="130" class="card"/>
+    <rect x="688" y="490" width="304" height="22" fill="#141414"/>
+    <text x="696" y="505" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">BRUSSELS · FINANCE</text>
+    <rect x="926" y="494" width="58" height="15" rx="3" fill="#1d4e89"/>
+    <text x="955" y="505" class="cream" font-size="8.5" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="700" y="522" width="42" height="38" fill="#1d4e89"/>
+    <text x="721" y="550" font-size="27" font-weight="700" class="cream" text-anchor="middle">09</text>
+    <text x="750" y="538" class="headline">De Cos picked as</text>
+    <text x="750" y="556" class="headline">next ECB chief</text>
+    <text x="700" y="575" class="body">To succeed Lagarde Feb 2027.</text>
+    <text x="700" y="589" class="body">Boone + Brunnermeier join</text>
+    <text x="700" y="603" class="body">board. Formal vote in Dec.</text>
+    <text x="700" y="616" class="source">SOURCE: REUTERS / EU COUNCIL</text>
+  </g>
+
+  <g>
+    <rect x="32" y="620" width="304" height="130" class="card"/>
+    <rect x="32" y="620" width="304" height="22" fill="#141414"/>
+    <text x="40" y="635" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">DR CONGO · HEALTH</text>
+    <rect x="264" y="624" width="64" height="15" rx="3" fill="#1d4e89"/>
+    <text x="296" y="635" class="cream" font-size="8.7" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="44" y="652" width="42" height="38" fill="#1d4e89"/>
+    <text x="65" y="680" font-size="27" font-weight="700" class="cream" text-anchor="middle">10</text>
+    <text x="94" y="668" class="headline">Ebola cases pass</text>
+    <text x="94" y="686" class="headline">12,000 in Congo</text>
+    <text x="44" y="705" class="body">12,021 cases, 5,904 deaths</text>
+    <text x="44" y="719" class="body">across 8 provinces.</text>
+    <text x="44" y="733" class="body">Fighting disrupts response.</text>
+    <text x="44" y="746" class="source">SOURCE: UN / MONUSCO</text>
+  </g>
+
+  <g>
+    <rect x="360" y="620" width="304" height="130" class="card"/>
+    <rect x="360" y="620" width="304" height="22" fill="#141414"/>
+    <text x="368" y="635" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">BANGKOK · DISASTER</text>
+    <rect x="568" y="624" width="88" height="15" rx="3" fill="#1d4e89"/>
+    <text x="612" y="635" class="cream" font-size="8.2" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="372" y="652" width="42" height="38" fill="#1d4e89"/>
+    <text x="393" y="680" font-size="27" font-weight="700" class="cream" text-anchor="middle">11</text>
+    <text x="422" y="668" class="headline">Refinery blast</text>
+    <text x="422" y="686" class="headline">injures 9 in Bangkok</text>
+    <text x="372" y="705" class="body">Bangchak 120k bpd plant;</text>
+    <text x="372" y="719" class="body">3 critical; residents</text>
+    <text x="372" y="733" class="body">evacuated; fire out 15:15.</text>
+    <text x="372" y="746" class="source">SOURCE: CNA / AL JAZEERA</text>
+  </g>
+
+  <g>
+    <rect x="688" y="620" width="304" height="130" class="card"/>
+    <rect x="688" y="620" width="304" height="22" fill="#141414"/>
+    <text x="696" y="635" class="cream" font-size="9.5" font-weight="700" letter-spacing="0.2">KYOTO · FINANCE</text>
+    <rect x="896" y="624" width="88" height="15" rx="3" fill="#1d4e89"/>
+    <text x="940" y="635" class="cream" font-size="8.2" font-weight="700" text-anchor="middle">OFFICIAL</text>
+    <rect x="700" y="652" width="42" height="38" fill="#1d4e89"/>
+    <text x="721" y="680" font-size="27" font-weight="700" class="cream" text-anchor="middle">12</text>
+    <text x="750" y="668" class="headline">ASEAN+3 launch</text>
+    <text x="750" y="686" class="headline">payments working group</text>
+    <text x="700" y="705" class="body">China, Japan, Korea + ASEAN</text>
+    <text x="700" y="719" class="body">link payments, align digital</text>
+    <text x="700" y="733" class="body">assets. $240bn safety net.</text>
+    <text x="700" y="746" class="source">SOURCE: REUTERS</text>
+  </g>
+
+  <rect x="32" y="756" width="960" height="178" fill="#e8e1d3"/>
+  <text x="44" y="774" font-size="15" font-weight="700">ALSO IN THE NEWS</text>
+  <g class="item">
+    <text x="44" y="790"><tspan class="item-place">13 · NEW YORK</tspan><tspan> — Thanksgiving storm postpones parade for first time in 100 years.</tspan></text>
+    <text x="44" y="802"><tspan class="item-place">14 · WASHINGTON</tspan><tspan> — Trump demands GDP probe; Q3 revised to 4.3%.</tspan></text>
+    <text x="44" y="814"><tspan class="item-place">15 · WASHINGTON</tspan><tspan> — Message attacks foes; Iran 'victory at hand'.</tspan></text>
+    <text x="44" y="826"><tspan class="item-place">16 · IOWA</tspan><tspan> — Army detonated ~5t lead azide Wed; EPA results due Thu.</tspan></text>
+    <text x="44" y="838"><tspan class="item-place">17 · BRUSSELS</tspan><tspan> — EU split over budget and €45bn Ukraine loan.</tspan></text>
+    <text x="44" y="850"><tspan class="item-place">18 · LONDON</tspan><tspan> — £8.7bn submarine deal; 3,000 jobs, boats warfighting ready.</tspan></text>
+    <text x="44" y="862"><tspan class="item-place">19 · IBIZA</tspan><tspan> — Diesel tanker sinks near Ibiza; 1 dead, up to 7,000 tonnes.</tspan></text>
+    <text x="44" y="874"><tspan class="item-place">20 · PARIS</tspan><tspan> — Depardieu to stand trial over alleged 2018 rape.</tspan></text>
+    <text x="44" y="886"><tspan class="item-place">21 · BUCHAREST</tspan><tspan> — Prosecutors charge Simion with inciting violence.</tspan></text>
+    <text x="44" y="898"><tspan class="item-place">22 · GLOBAL</tspan><tspan> — UN: 5 women killed hourly by partners or family in 2025.</tspan></text>
+    <text x="44" y="910"><tspan class="item-place">23 · NAIROBI</tspan><tspan> — Court halts US Ebola facility; constitution breached.</tspan></text>
+    <text x="44" y="922"><tspan class="item-place">24 · BISSAU</tspan><tspan> — Junta delays elections to November 2028.</tspan></text>
+    <text x="44" y="934"><tspan class="item-place">25 · SUDAN</tspan><tspan> — Army downs FH-95 drone; AU welcomes Ethiopia talks.</tspan></text>
+  </g>
+  <g class="item">
+    <text x="520" y="790"><tspan class="item-place">26 · HAITI</tspan><tspan> — WHO chief warns 4.9m need health aid.</tspan></text>
+    <text x="520" y="802"><tspan class="item-place">27 · BRAZIL</tspan><tspan> — Mid-Nov inflation 0.22%; 12-month rate 4.64%.</tspan></text>
+    <text x="520" y="814"><tspan class="item-place">28 · BRASILIA</tspan><tspan> — Envoy withdrawn from Argentina; Milei not invited.</tspan></text>
+    <text x="520" y="826"><tspan class="item-place">29 · CARACAS</tspan><tspan> — US, Qatar bridge loans to clear bank arrears: sources.</tspan></text>
+    <text x="520" y="838"><tspan class="item-place">30 · ISLAMABAD</tspan><tspan> — JUI-F blocks highways after leaders detained.</tspan></text>
+    <text x="520" y="850"><tspan class="item-place">31 · DHAKA</tspan><tspan> — Hasina ex-aide arrested; 108 platoons deployed.</tspan></text>
+    <text x="520" y="862"><tspan class="item-place">32 · KATHMANDU</tspan><tspan> — Nepal to declare 213 missing Indians dead.</tspan></text>
+    <text x="520" y="874"><tspan class="item-place">33 · BEIJING</tspan><tspan> — Network roadmap unveiled; commercial 6G by 2030.</tspan></text>
+    <text x="520" y="886"><tspan class="item-place">34 · BEIJING</tspan><tspan> — First unified green-power trade clears 6.2bn kWh.</tspan></text>
+    <text x="520" y="898"><tspan class="item-place">35 · GUANGXI</tspan><tspan> — Denisovan teeth extend range to south China (Nature).</tspan></text>
+    <text x="520" y="910"><tspan class="item-place">36 · TOKYO</tspan><tspan> — Chubu penalises 13 for Hamaoka seismic-data falsification.</tspan></text>
+    <text x="520" y="922"><tspan class="item-place">37 · CANBERRA</tspan><tspan> — Digital Duty of Care Bill passes; fines up to 5% revenue.</tspan></text>
+    <text x="520" y="934"><tspan class="item-place">38 · GLOBAL</tspan><tspan> — UNCTAD: seaborne trade stagnates; 4 chokepoints pressed.</tspan></text>
+  </g>
+
+  <rect x="32" y="940" width="960" height="54" rx="2" fill="#fffdf7" stroke="#b3231b" stroke-width="2"/>
+  <text x="44" y="960" fill="#b3231b" font-size="13" font-weight="700">DATE CHECK — Every story happened or was first reported on 26 November 2026.</text>
+  <text x="44" y="981" font-size="11.5">Excluded: Cairo tanker crash (25 Nov; detention 26 Nov); Macy's parade (28 Nov); Hasina return (16 Dec, planned); Guinea-Bissau vote (Nov 2028; announced 26 Nov).</text>
+
+  <line x1="32" y1="1005" x2="992" y2="1005" stroke="#141414" stroke-width="1"/>
+  <text x="512" y="1019" font-size="11.5" font-weight="700" text-anchor="middle">Thursday, 26 November 2026 · Sources: Reuters, AP, Al Jazeera, Xinhua, UN News, BBC, CNA, KCNA · One day, one page.</text>
+</svg>
